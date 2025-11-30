@@ -213,17 +213,9 @@ npm run build
 
 This project License - see the [LICENSE](LICENSE) file for details.
 
-## 🙏 Acknowledgments
-
-- **React Team** - For the amazing framework
-- **Vite Team** - For the blazing-fast build tool
-- **TailwindCSS** - For the utility-first CSS framework
-- **DaisyUI** - For beautiful UI components
-- **Unsplash** - For high-quality product images
-
 ## 📞 Support
 
-For support, email alamin24.7oli@gmail.com or join our Slack channel.
+For support, email mdalaminkhan.tech@gmail.com or join our Slack channel.
 
 ---
 
